@@ -12,5 +12,5 @@ From the **Extensions** tab in the **Admin** section of your Course menu, you ca
     
 .. important:: Extensions enabled at the course level cannot be disabled at the assignment level. If you prefer selective enablement per assignment, use the :ref:`bulk assignment update <bulk-assignment-update>` feature or configure extensions for each assignment.
 
-.. image:: /img/course_settings/course-level-extensions.png
+.. image:: /img/course-level-extensions.png
     :alt: Course-level Extensions Settings

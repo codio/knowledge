@@ -31,6 +31,7 @@ Things you should know about the CSV template:
 **Here is a reference guide on how to update your CSV template file:** 
 
 
+
 .. list-table:: Assignment Configuration Fields
    :header-rows: 1
    :widths: 15 10 10 65
@@ -91,6 +92,22 @@ Things you should know about the CSV template:
      - text
      - TRUE, FALSE
      - Allow students to request for a regrade of their assignment.
+   * - disable_mark_as_completed
+     - text
+     - TRUE, FALSE
+     - Prevent students from marking the assignment as completed themselves.
+   * - complete_requires_all_answered
+     - text
+     - TRUE, FALSE
+     - Students must answer all assessments before they can mark the assignment as completed.
+   * - reset_assignment_by_student
+     - text
+     - TRUE, FALSE
+     - Allow students to reset the assignment to its original state.
+   * - disable_download_by_student
+     - text
+     - TRUE, FALSE
+     - Prevent students from downloading the assignment files.
    * - prime_time
      - integer and text
      - mm/dd/yyyy h:mm AM/PM (e.g., 05/08/2025 6:44 PM)
@@ -111,8 +128,6 @@ Things you should know about the CSV template:
      - text
      - TRUE, FALSE
      - Student can request hints for completing the assessment requirements.
-
-
 
 Once you have updated/modified your CSV template file, you are now ready to bulk update the assignment settings.
 
