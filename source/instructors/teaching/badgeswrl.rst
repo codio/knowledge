@@ -1,9 +1,4 @@
 .. meta::
-   :description: Badges for work ready labs
-
-.. _badges-wrl:
-
-.. meta::
    :description: How students earn badges in Work Ready Labs and what those badges show employers.
 
 .. _badges-wrl:
