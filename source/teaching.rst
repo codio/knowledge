@@ -16,6 +16,7 @@ Teaching
    instructors/teaching/behaviorinsights
    instructors/teaching/insights
    instructors/teaching/playback
+   instructors/teaching/badgeswrl
    instructors/teaching/commenting
    instructors/teaching/cursor
    instructors/teaching/resetpassword
