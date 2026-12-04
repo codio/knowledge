@@ -13,6 +13,12 @@ We do not report small bug fixes or issues that affect individual users, who we 
 `[I]` = Update or improvement
 `[F]` = New feature
 
+
+**December 2026**
+
+- `[F] [4th]`: Added free two week trial :ref:`Pay for Codio <paying>`. 
+
+
 **October 2026**
 
 - `[F] [29th]`: Bookstores can now sign up to our :ref:`Bookstore Portal <bookstore-portal>` and automatically create bookstore orders. 

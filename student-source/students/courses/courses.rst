@@ -18,3 +18,4 @@ Your Courses
    view-grade
    restore-files
    audio-video
+   studentbadgeswrl

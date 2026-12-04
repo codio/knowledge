@@ -14,14 +14,18 @@ If your institution doesn't provide a Codio subscription, you'll need to purchas
 
 Individual Billing and Payment
 ------------------------------
-To access Codio, you may need to purchase a subscription. The payment dialog will appear automatically when you click on your first assignment.
 
-Some schools provide access codes that activate a Codio license. If you have a code, click the **Redeem Code** button and enter it.
+To use Codio, you may need a subscription. The payment dialog opens automatically the first time you click an assignment.
+
+You have three options:
+
+- **Redeem an access code**: If your school gave you an access code, click **Redeem Code** and enter it to activate your Codio license.
+- **Start a free trial**: Click **Start Free Access** to use Codio free for 14 days.
+- **Purchase a subscription**: Click **Subscribe** to pay by credit card.
 
 .. note::
-   Codes are case-sensitive. Enter the code exactly as provided.
+   Access codes are case-sensitive. Enter your code exactly as your school provided it.
 
-If you don't have a code, you can purchase a subscription using a credit card. Click the Subscribe button to proceed with your payment.
 
 Purchasing your subscription through the Campus Bookstore
 ---------------------------------------------------------
