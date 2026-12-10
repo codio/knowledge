@@ -18,6 +18,8 @@ Dynamic Registration simplifies the setup process by automatically sharing confi
 Access LTI Integration Settings in Codio
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. important::
+   You must be an organization owner to access LTI integration settings, including LTI links and credentials.
 
 .. image:: /img/codiolti13settingsDyReg.png
     :alt: LTI 1.3 settings in Codio

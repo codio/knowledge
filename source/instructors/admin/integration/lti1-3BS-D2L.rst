@@ -19,6 +19,9 @@ Access LTI Integration settings in Codio
    :alt: LTI 1.3 settings in Codio
    :width: 500px    
 
+.. important::
+   You must be an organization owner to access LTI integration settings, including LTI links and credentials.
+
 1. Click your username in the top-right corner, then select **Organizations** from the menu.
 2.  In the **Organizations** area, click the name of your organization.
 3.  Select the **LTI Integrations** tab.
