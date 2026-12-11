@@ -86,7 +86,12 @@ Examples of regular expressions supported for blank fields:
 
 - **Points** - Enter the score for correctly answering the question. You can choose any positive numeric value. If this is an ungraded assessment, enter zero (0).
 
-- **Show Expected Answer** - Toggle to show students the expected output when they have submitted an answer for the question. To suppress expected output, disable the setting.
+- **Show Expected Answer** - Choose when students can see the expected answer for the question:
+
+  - **Never** - Students never see the expected answer.
+  - **When grades are released** - Students see the expected answer after you release grades for the assignment.
+  - **After every attempt** - Students see the expected answer each time they submit an answer.
+  - **Always** - Students can see the expected answer at any time.
   
 - **Define Number of Attempts** - enable to set the number of attempts students can make for this assessment. If disabled, the student can make unlimited attempts.
 

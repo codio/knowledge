@@ -55,6 +55,9 @@ In Blackboard:
 Part 2: In Codio - Create the configuration
 -------------------------------------------
 
+.. important::
+   You must be an organization owner to access LTI integration settings, including LTI links and credentials.
+
 In Codio:
 ~~~~~~~~~
 - Click your username in the top-right corner, then select **Organizations** from the menu.

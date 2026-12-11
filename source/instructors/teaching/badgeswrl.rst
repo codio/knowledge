@@ -41,12 +41,18 @@ Each lab takes about 30 minutes and earns one badge and one portfolio artifact. 
 Earning a badge
 ~~~~~~~~~~~~~~~~
 
+.. image:: /img/BadgeWRL.png
+   :alt: BadgeWRL
+   :width: 500px
+
 Students earn a badge by completing a lab from start to finish. To do that, they must:
 
 1. Work through every step of the lab.
 2. Submit their deliverable.
 3. Complete the debrief at the end of the lab.
+4. Score at or above the lab's passing grade threshold.
+
+Instructors can change the passing grade threshold for each lab to set the score students need to earn the badge.
 
 .. important::
-   The badge is awarded automatically when the student finishes. Students can't claim a badge themselves, and instructors can't grant one manually.
-
+   The badge is awarded automatically when a student meets these requirements. Students can't claim a badge themselves, and instructors can't grant one manually.
