@@ -65,6 +65,10 @@ Instructors can grade Grade Book assessments using either of the following metho
 .. image:: /img/guides/Gradebooktesticon.png
    :alt: Gradebook test icon
 
+.. tip::
+   Hover over any assessment type icon to see the name of the assessment type it represents. For example, hovering over the Multiple Choice icon displays **Multiple Choice**.
+
+
 .. image:: /img/guides/Gradebookgradingscreen.png
    :alt: Gradebook grading screen
    :width: 450px

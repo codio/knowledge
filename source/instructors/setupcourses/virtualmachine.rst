@@ -24,7 +24,7 @@ Virtual machines are not available for individual projects (ie when created in *
 
 When virtual machines have been enabled for your organization, follow these steps:
 
-Enabling VM for the Course
+Enabling VM for the course
 **************************
 
 - On the **Courses** page, select the course and then click the **Course Details** tab.
@@ -37,9 +37,25 @@ Enabling VM for the Course
 
 - Select **Performance** to allocate the memory required.
 
-
+- Optionally, toggle on **Keep a warm-up pool of instances** to reduce how long students wait for a VM to boot. This is off by default. See :ref:`Warm-up pool <vm-warmup-pool>` below for details.
 
 - Save the changes.
+
+.. _vm-warmup-pool:
+
+Warm-up pool of instances
+*************************
+
+Starting a VM from scratch can take some time. A warm-up pool keeps instances already started and ready to use, which reduces how long students wait for a VM to boot. This works the same way warm-up works for sandboxes.
+
+- The warm-up pool is set at the **Course** level and is switched off by default.
+- When enabled, Codio keeps **3** pre-started instances ready.
+- The pool is shared with any other courses that use the same **Stack** and **Performance** type.
+
+.. figure:: /img/vm-warmup-pool.png
+   :alt: Keep a warm-up pool of instances toggle
+
+When you switch the toggle on, a warning is displayed. Preparing a warmed-up pool can take up to 30 minutes after you save, so turn it on well before students need to access the assignment.
 
 Setting up the assignment(s)
 ****************************
@@ -340,5 +356,3 @@ Following are some example of commands that can be used to interact with Virtual
                 | course.assignment.end   | 2024-07-31T10:44:01Z                 |
                 | course.vm.enabled       | false                                |
                 +-------------------------+--------------------------------------+
-
-

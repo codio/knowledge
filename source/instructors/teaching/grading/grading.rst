@@ -45,6 +45,15 @@ Once students have completed their assignments, they notify the teacher by using
 .. image:: /img/grading-assign.png
    :alt: Assign Grade
 
+Clicking the points for a student displays all the assessments in that assignment, along with the student's responses for some assessment types.
+
+.. image:: /img/guides/Gradebooktesticon.png
+   :alt: Gradebook test icon
+
+.. tip::
+   Hover over any assessment type icon to see the name of the assessment type it represents. For example, hovering over the Multiple Choice icon displays **Multiple Choice**.
+
+
 From inside a student's project, you can jump to next/previous student's assignment using **Next** or **Previous** button at the top.
 
 If there is another assessment that is ungraded in the assignment, the **Next Ungraded** and **Previous Ungraded** buttons will appear in the top menu. When clicked, you will be brought to the respective guide page containing the ungraded assessment.
