@@ -16,6 +16,7 @@ We do not report small bug fixes or issues that affect individual users, who we 
 
 **December 2026**
 
+- `[F] [17th]`: Added a warm-up pool option for Virtual Machines, which keeps pre-started instances ready so students don't have to wait for a VM to boot :ref:`Warm-up pool <vm-warmup-pool>`.
 - `[F] [4th]`: Added free two-week trial :ref:`Pay for Codio <paying>`. 
 
 
