@@ -37,7 +37,7 @@ Enabling VM for the course
 
 - Select **Performance** to allocate the memory required.
 
-- Optionally, toggle on **Keep a warm-up pool of instances** so students don't have to wait for a VM to boot. This is off by default. See :ref:`Warm-up pool <vm-warmup-pool>` below for details.
+- Optionally, toggle on **Keep a warm-up pool of instances** to reduce how long students wait for a VM to boot. This is off by default. See :ref:`Warm-up pool <vm-warmup-pool>` below for details.
 
 - Save the changes.
 
@@ -46,7 +46,7 @@ Enabling VM for the course
 Warm-up pool of instances
 *************************
 
-Starting a VM from scratch can take some time. A warm-up pool keeps instances already started and ready to use, so students can begin working on a VM right away. This works the same way warm-up works for sandboxes.
+Starting a VM from scratch can take some time. A warm-up pool keeps instances already started and ready to use, which reduces how long students wait for a VM to boot. This works the same way warm-up works for sandboxes.
 
 - The warm-up pool is set at the **Course** level and is switched off by default.
 - When enabled, Codio keeps **3** pre-started instances ready.
